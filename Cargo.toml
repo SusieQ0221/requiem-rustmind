@@ -1,0 +1,9 @@
+[package]
+name = "rustmind_adventure"
+version = "1.0.0"
+edition = "2021"
+description = "RustMind Adventure: an AI NPC driven text adventure game for a Rust course final project"
+
+[profile.release]
+opt-level = 2
+strip = true

@@ -1,0 +1,7 @@
+/target/
+/savegame.json
+*.pdb
+*.exe
+*.dll
+*.rlib
+*.rmeta
